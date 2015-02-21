@@ -10,7 +10,7 @@
 #### Index
 
 - [[Vision Statement| VisionStatement]]
- - [[Game Logline](Logline#heading) 
+ - [[Game Logline](Logline) 
 
  - [[Gameplay Synopsis|Synopsis]]
 
