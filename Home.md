@@ -10,9 +10,9 @@
 #### Index
 
 - [[Vision Statement| VisionStatement]]
- - Game Logline
+ - [[Game Logline|Logline]]
 
- - Gameplay Synopsis
+ - [[Gameplay Synopsis|Synopsis]]
 
   - Uniqueness
   - Mechanics
