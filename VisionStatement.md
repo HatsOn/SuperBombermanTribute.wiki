@@ -11,4 +11,6 @@
     The player character (PC) 
  - **Setting**
  - **Look and feel**
+
     Cheerful, Colorful, Japanese, frantic, strategic.
+
