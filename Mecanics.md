@@ -56,6 +56,4 @@ If the player uses the second model then the player is more connected to the sur
 
 #This serves for one primary objective. NOT DYING#
 
-While completing the first objective of not dying 
-
-  -
+[Next Page](Mecanics2)
