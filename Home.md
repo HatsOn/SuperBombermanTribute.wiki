@@ -15,9 +15,9 @@
  - [Gameplay Synopsis](VisionStatement#Gameplay Synopsis) 
 
   - [Uniqueness](VisionStatement#Uniqueness)
-  - [Mechanics](VisionStatement#Mechanics
+  - [Mechanics](VisionStatement#Mechanics)
   - [Setting](VisionStatement#Setting)
-  - [Look and feel(VisionStatement#Look and feel)
+  - [Look and feel](VisionStatement#Look and feel)
   
 - [[Audience, Platform, and Marketing|Audience/Platform/Marketing]]
 
