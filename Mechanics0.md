@@ -1,6 +1,6 @@
-[Single Player Mecanics](sMecanics)
+[Single Player Mecanics](sMechanics)
 
 
 
 
-[Multiplayer Mecanics](mMecanics)
+[Multiplayer Mecanics](mMechanics)
