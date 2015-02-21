@@ -15,3 +15,5 @@
 
     Cheerful, Colorful, Japanese, frantic, strategic.
 
+![](http://www.gamefabrique.com/storage/screenshots/snes/super-bomberman-1-04.png)
+
