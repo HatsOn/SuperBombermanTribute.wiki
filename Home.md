@@ -14,10 +14,10 @@
 
  - [Gameplay Synopsis](VisionStatement#Gameplay Synopsis) 
 
-  - [[Uniqueness|Synopsis]][Gameplay Synopsis](VisionStatement#Gameplay Synopsis)
-  - [[Mechanics|Synopsis]][Gameplay Synopsis](VisionStatement#Gameplay Synopsis)
-  - [[Setting|Synopsis]][Gameplay Synopsis](VisionStatement#Gameplay Synopsis)
-  - [[Look and feel|Synopsis]][Gameplay Synopsis](VisionStatement#Gameplay Synopsis)
+  - [Uniqueness](VisionStatement#Uniqueness)
+  - [Mechanics](VisionStatement#Mechanics
+  - [Setting](VisionStatement#Setting)
+  - [Look and feel(VisionStatement#Look and feel)
   
 - [[Audience, Platform, and Marketing|Audience/Platform/Marketing]]
 
