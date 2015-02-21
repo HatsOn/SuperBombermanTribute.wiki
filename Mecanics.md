@@ -23,7 +23,7 @@ The player thinks where to place bombs, she/he manages different things to come 
 This spots can be decided in two different ways
     The two spots are decided before all action (full strategy)
     
-    the bombing place is decided first, and when the bomb is placed then the place to hide is choosen         while moving away from the bomb/s  
+    the bombing place is decided first, and when the bomb is placed then the place to hide is choosen         while moving away from the bombs  
 
 
 #This serves for one primary objective. NOT DYING#
