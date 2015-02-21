@@ -2,13 +2,28 @@
 
 **Controls**
 
+
+
+
+
 The player character (PC) can move in a 2D Perpendicular Perspective. In a tile-based square matrix 
     
     - UP/DOWN 
 
     - RIGHT/LEFT 
 
-The player character can leave bombs on the spot where he is.
+
+
+
+
+
+
+**The player character can set bombs on the spot where he is.**
+
+
+
+
+
 
 
 **CORE MECHANICS short (Sets of actions that are used by the player repeatedly)**
@@ -35,7 +50,8 @@ There's a need to force the player to swap between these two modes of decision t
 
 If the player uses the first model of taking decisions then it will be easy and can serve as a relaxing point as well as introducing new challenges.
 
-If the player uses the second model then the player is more connected to the surprise element and the complexity and difficulty of their outcome, creating that sense of fun. Trying to imagine and visualize the outcome of your actions + getting surprised by the REAL outcome = #FUN#
+If the player uses the second model then the player is more connected to the surprise element and the complexity and difficulty of their outcome, creating that sense of fun. Trying to imagine and visualize the outcome of your actions + getting surprised by the REAL outcome = 
+#FUN
 
 
 #This serves for one primary objective. NOT DYING#
