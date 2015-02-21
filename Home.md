@@ -13,7 +13,7 @@
  - [Game Logline](VisionStatement#Game Logline) 
  - [Gameplay Synopsis](VisionStatement#Gameplay Synopsis) 
   - [Uniqueness](VisionStatement#Uniqueness)
-  - [Mechanics](Mechanics#Mechanics)
+  - [Mechanics](Mechanics0#Mechanics)
   - [Setting](VisionStatement#Setting)
   - [Look and feel](VisionStatement#Look and feel)
   
