@@ -10,7 +10,12 @@
     Compelling explosion sound and graphics 
  - **Mechanics**
     
-    The player character (PC) 
+    The player character (PC) can move in a 2D Perpendicular Perspective. 
+    
+    - UP/DOWN
+ 
+    - RIGHT/LEFT
+    
  - **Setting**
  - **Look and feel**
 
