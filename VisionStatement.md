@@ -1,6 +1,6 @@
 - Game Logline
 
-Defeat all enemies placing bombs and picking powerups then escape finding the portal.
+     Defeat all enemies placing bombs and picking powerups then escape finding the portal.
 
 - Gameplay Synopsis
 
