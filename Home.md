@@ -10,6 +10,14 @@
 #### Index
 
 - [[Vision Statement| VisionStatement]]
+ - Game Logline
+
+ - Gameplay Synopsis
+
+  - Uniqueness
+  - Mechanics
+  - Setting
+  - Look and feel
   
 - [[Audience, Platform, and Marketing|Audience/Platform/Marketing]]
 
