@@ -5,10 +5,10 @@
 - **Gameplay Synopsis**
 
  - **Uniqueness**
- The character is cute. Bombs as tools for puzzleing. Even multiplayer (last implementation)
- Compelling explosion sound and graphics 
+    The character is cute. Bombs as tools for puzzleing. Even multiplayer (last implementation)
+    Compelling explosion sound and graphics 
  - **Mechanics**
- The player character (PC) 
+    The player character (PC) 
  - **Setting**
  - **Look and feel**
- Cheerful, Colorful, Japanese, frantic, strategic.
+    Cheerful, Colorful, Japanese, frantic, strategic.
