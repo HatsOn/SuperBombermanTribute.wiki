@@ -1,4 +1,4 @@
-#This is the mechanics section of the GDD. 
+#SINGLE PLAYER
 
 **Controls**
 
