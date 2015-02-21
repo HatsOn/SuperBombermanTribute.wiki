@@ -11,9 +11,7 @@
 
 - [[Vision Statement| VisionStatement]]
  - [Game Logline](VisionStatement#Game Logline) 
-
  - [Gameplay Synopsis](VisionStatement#Gameplay Synopsis) 
-
   - [Uniqueness](VisionStatement#Uniqueness)
   - [Mechanics](VisionStatement#Mechanics)
   - [Setting](VisionStatement#Setting)
