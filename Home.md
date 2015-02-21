@@ -14,10 +14,10 @@
 
  - [[Gameplay Synopsis|Synopsis]]
 
-  - Uniqueness
-  - Mechanics
-  - Setting
-  - Look and feel
+  - [[Uniqueness|Synopsis]]
+  - [[Mechanics|Synopsis]]
+  - [[Setting|Synopsis]]
+  - [[Look and feel|Synopsis]]
   
 - [[Audience, Platform, and Marketing|Audience/Platform/Marketing]]
 
