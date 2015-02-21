@@ -8,7 +8,7 @@
    
     The character is cute. Bombs as tools for puzzleing. Even multiplayer (last implementation)
     Compelling explosion sound and graphics 
- - **Mechanics**
+ - [**Mechanics**](Mecanics#Mecanics)
     
     The player character (PC) can move in a 2D Perpendicular Perspective. 
     
