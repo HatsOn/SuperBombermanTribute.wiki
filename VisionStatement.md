@@ -11,6 +11,10 @@
  - [**Mechanics**](Mecanics#Mecanics)
     
  - **Setting**
+
+ Japanese stravaganza, bright colors and fantasy dream like environments, a la Super Mario Bros.
+ 
+
  - **Look and feel**
 
     Cheerful, Colorful, Japanese, frantic, strategic.
