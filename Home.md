@@ -19,7 +19,7 @@
   
 - [[Audience, Platform, and Marketing|Audience/Platform/Marketing]]
 
-- [[Gameplay|Mecanics]]
+- [[Gameplay|Gameplay]]
 
 - [[Game Characters|Characters]]
 
