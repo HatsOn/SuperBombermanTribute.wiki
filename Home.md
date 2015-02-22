@@ -19,12 +19,12 @@
   
 - [[Audience, Platform, and Marketing|Audience/Platform/Marketing]]
 
-- [[Gameplay|Gameplay]]
-
+- [[Game System|Gameplay]]
+ - [[Rules|Gameplay]]
+ - [[Objects|Gameplay]]
 - [[Game Characters|Characters]]
 
 - [[Game World|World]]
 
 - [[Content list (All media)|Content]]
-
 
