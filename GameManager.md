@@ -20,6 +20,8 @@ This page belongs to the rules of the game system itself. They are directly tied
 
 The player character and enemies can't move beyond the outer walls
 
+![](https://github.com/weprikjm/Bomberman/blob/master/Pictures/bombermanGRIDWalls.png)
+
 
 
 
