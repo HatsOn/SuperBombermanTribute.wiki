@@ -57,4 +57,4 @@ Notice that the balance between those modes of thinking is crucial to not bore t
 
 #This serves for one primary objective. NOT DYING#
 
-[Next Page](Mecanics2)
+[Next Page](Mechanics2)
