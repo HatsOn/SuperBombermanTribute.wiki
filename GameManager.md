@@ -8,4 +8,3 @@ This page belongs to the rules of the game system itself. They are directly tied
   
   - It is represented with squares on the top of the UI
 
-![](/Users/Ruben/Desktop/BombermanTime.png)
