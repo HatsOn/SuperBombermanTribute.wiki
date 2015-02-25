@@ -12,7 +12,7 @@ This page belongs to the rules of the game system itself. They are directly tied
 
   - Once one square is finished it turns black and the clock starts again 
   
-  - During the transition from square to square there's an alarm hurry like sound played before damaging   you.
+  - During the transition from square to square there's an alarm hurry like sound played before damaging   the player.
 
   - There's one second delay at the beginning of the level before the clock starts running
 
