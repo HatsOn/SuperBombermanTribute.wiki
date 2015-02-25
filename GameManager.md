@@ -30,6 +30,8 @@ The player character and enemies can't move beyond the outer walls
 ![](https://github.com/weprikjm/Bomberman/blob/master/Pictures/bombermanGRIDWalls.png)
 
 
+[More Rules](GameManager2)
+
 
 
 
