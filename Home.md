@@ -20,7 +20,7 @@
 - [[Audience, Platform, and Marketing|Audience/Platform/Marketing]]
 
 - [[Game System|Game System]]
-- [[Game Manager|GameManager]]
+   - [[Game Manager|GameManager]]
 
   - [[Player Controller|PlayerController]]
 
@@ -28,7 +28,8 @@
 
   - [[PowerUps|PowerUps]]
 
-  - [[Game World|World]]
+
+- [[Game World|World]]
 
 - [[Content list (All media)|Content]]
 
