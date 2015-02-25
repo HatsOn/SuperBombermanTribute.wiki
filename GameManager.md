@@ -11,6 +11,8 @@ This page belongs to the rules of the game system itself. They are directly tied
   - The time is represented by an advancing clock of 8 segments (8 different positions for each second)
 
   - Once one square is finished it turns black and the clock starts again 
+  
+  - During the transition from square to square there's an alarm hurry like sound played before damaging   you.
 
   - There's one second delay at the beginning of the level before the clock starts running
 
