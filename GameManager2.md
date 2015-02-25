@@ -12,3 +12,6 @@ In this case, the game goes into the game over screen. A 4 digit number ranging 
 
 ![](https://github.com/weprikjm/Bomberman/blob/master/Pictures/BombermanSetPassword.png)
 
+
+[Back](GameManager)
+
