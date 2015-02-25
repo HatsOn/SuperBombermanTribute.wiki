@@ -20,11 +20,15 @@
 - [[Audience, Platform, and Marketing|Audience/Platform/Marketing]]
 
 - [[Game System|Game System]]
- - [[Rules|Gameplay]]
- - [[Objects|Gameplay]]
-- [[Game Characters|Characters]]
+- [[Game Manager|GameManager]]
 
-- [[Game World|World]]
+  - [[Player Controller|PlayerController]]
+
+  - [[Enemies|Enemies]]
+
+  - [[PowerUps|PowerUps]]
+
+  - [[Game World|World]]
 
 - [[Content list (All media)|Content]]
 
