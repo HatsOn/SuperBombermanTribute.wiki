@@ -19,7 +19,7 @@
   
 - [[Audience, Platform, and Marketing|Audience/Platform/Marketing]]
 
-- [[Game System|Gameplay]]
+- [[Game System|Game System]]
  - [[Rules|Gameplay]]
  - [[Objects|Gameplay]]
 - [[Game Characters|Characters]]
