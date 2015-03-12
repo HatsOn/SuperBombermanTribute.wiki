@@ -17,7 +17,7 @@ The outcome of this leads to discover
 
 
 
-
+Killing more than 1 enemy in a row means getting more points. First enemy is priced 200 points for example while the second one you earn 400.
 
 
 
