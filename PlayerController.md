@@ -13,7 +13,7 @@ This page belongs to the rules of the Player Controller. They are directly tied 
 **Movement**
 - The Player Character can move up, down, left,and right in a top view
   
-  - He is subjected by the rules of boundaries, and the rules of [blocks blockage](GameSystem) (you cannot trespass    special objects such as walls)
+  - He is subjected by the rules of boundaries, and the rules of [blocks blockage](GameManager) (you cannot trespass    special objects such as walls)
 
   - If the player happen to run into a bomb explosion or an enemy bounding box the player loses a life
 
