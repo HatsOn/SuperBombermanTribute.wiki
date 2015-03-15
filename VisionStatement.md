@@ -9,7 +9,7 @@
    
     The character is cute. Bombs as tools for puzzleing. Even multiplayer (last implementation)
     Compelling explosion sound and graphics. Nintendo level of excellence.
- - [**Mechanics**](Mechanics0)
+
     
  - **Setting**
 
