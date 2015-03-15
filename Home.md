@@ -32,7 +32,7 @@
 
 4 [Narrative Structure](Narrative)
 
-5 [Game Play](GamePlay)
+5 [Game play](Mechanics0)
 
 6 [Room Map](RoomMap)
 
