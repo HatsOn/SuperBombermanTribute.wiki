@@ -44,6 +44,10 @@ Some Tiles are solid meaning that the player cannot go through them. Instead the
  - Feature: These walls have an offset that helps the player to smoothly transition from one side of the tile to another (circling around it). Visually, it's as the player diagonally moves.
 
 
-![](https://github.com/weprikjm/Bomberman/blob/master/Pictures/bombermanGRIDWalls.png)
+![](https://github.com/weprikjm/Bomberman/blob/master/Pictures/OffsetCoolness.png)
  
 [More Rules](GameManager2)
+
+
+
+[Back](GameSystem)
