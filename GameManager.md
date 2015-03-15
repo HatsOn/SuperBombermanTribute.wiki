@@ -1,4 +1,4 @@
-[Back](Home)
+[Back](GameSystem)
 
 This page belongs to the rules of the game system itself. They are directly tied to other entities.
 
