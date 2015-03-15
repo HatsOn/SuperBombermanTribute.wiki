@@ -1,4 +1,5 @@
 [back](Home)
+
 This is the page where the rule system is represented.
 
 - [[Game Manager|GameManager]]
