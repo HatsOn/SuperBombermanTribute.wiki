@@ -22,14 +22,10 @@ This page belongs to the rules of the Player Controller. They are directly tied 
 
 ![](https://github.com/weprikjm/Bomberman/blob/master/Pictures/bombHurt2.png)
 
+**Placing Bombs**
+- The player controller can place [bombs](bombs) where he stands. One bomb per tile can be placed.
 
-
-**Boundaries**
-
-The player character and enemies can't move beyond the outer walls
  
- - If the player or enemy gets in contact with the wall (meaning that their size in pixels is the same as the tile) the character stops moving but the animation keeps running
-
 
 
 
