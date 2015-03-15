@@ -34,11 +34,16 @@ The player character and enemies can't move beyond the outer walls
 ![](https://github.com/weprikjm/Bomberman/blob/master/Pictures/bombermanGRIDWalls.png)
 
 
-[More Rules](GameManager2)
 
 
 
+**Blockage**
+
+Some Tiles are solid meaning that the player cannot go through them. Instead the player must go around them.
+
+ - Feature: These walls have an offset that helps the player to smoothly transition from one side of the tile to another (circling around it). Visually, it's as the player diagonally moves.
 
 
+![](https://github.com/weprikjm/Bomberman/blob/master/Pictures/bombermanGRIDWalls.png)
  
-
+[More Rules](GameManager2)
