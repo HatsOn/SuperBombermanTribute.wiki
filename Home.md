@@ -28,8 +28,12 @@
 
   - [[PowerUps|PowerUps]]
 
+4 [Narrative Structure](Narrative)
 
-4 [[Game World|World]]
+5 [Game Play](GamePlay)
 
-5 [[Content list (All media)|Content]]
+6 [Room Map](RoomMap)
 
+7 [Title and Information Screens](Screens)
+
+8 [Audio Requirements](Audio)
