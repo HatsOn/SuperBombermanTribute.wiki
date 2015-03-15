@@ -19,7 +19,7 @@
 
 2 [Concept Art](ConceptArt)
 
-3 [[Game System|Game System]]
+3 [[Game System|GameSystem]]
   - [[Game Manager|GameManager]]
 
   - [[Player Controller|PlayerController]]
