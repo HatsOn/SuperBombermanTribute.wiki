@@ -1,3 +1,5 @@
+[back](Home)
+
 The narrative structure in this game is quite inexistent during most of the game.
 
 However there's a progression between different levels that leads to boss encounters at the end of the world (world = set of levels). There's a map showing which world the player goes next when one world is finished.
