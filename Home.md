@@ -24,6 +24,8 @@
 
   - [[Player Controller|PlayerController]]
 
+  - [[Bombs|Bombs]]
+
   - [[Enemies|Enemies]]
 
   - [[PowerUps|PowerUps]]
