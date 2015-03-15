@@ -9,7 +9,7 @@
 
 #### Index
 
-- [[Vision Statement| VisionStatement]]
+1 [[Vision Statement| VisionStatement]]
  - [Game Logline](VisionStatement#Game Logline) 
  - [Gameplay Synopsis](VisionStatement#Gameplay Synopsis) 
   - [Uniqueness](VisionStatement#Uniqueness)
@@ -17,7 +17,9 @@
   - [Setting](VisionStatement#Setting)
   - [Look and feel](VisionStatement#Look and feel)
 
-- [[Game System|Game System]]
+2 [Concept Art](ConceptArt)
+
+3 [[Game System|Game System]]
    - [[Game Manager|GameManager]]
 
   - [[Player Controller|PlayerController]]
@@ -27,7 +29,7 @@
   - [[PowerUps|PowerUps]]
 
 
-- [[Game World|World]]
+4 [[Game World|World]]
 
-- [[Content list (All media)|Content]]
+5 [[Content list (All media)|Content]]
 
