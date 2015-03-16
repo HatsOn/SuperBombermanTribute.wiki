@@ -15,11 +15,11 @@
 
 **Sounds**
 
-- Select option menu sound
-- Walking sound
-- Placing bomb sound
-- Bomb explosion sound
-- Picking up powerup sound
+- Select option menu Sound
+- Walking Sound
+- Placing bomb Sound
+- Bomb explosion Sound
+- Picking up powerup Sound
 
 
 
