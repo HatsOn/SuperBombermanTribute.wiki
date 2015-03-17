@@ -1,7 +1,7 @@
 [Home](Home)
 - **Game Logline**
 
-     Defeat all enemies placing bombs and picking powerups then escape finding the portal. [See Rules](Rules)
+     Defeat all enemies placing bombs and picking powerups then escape finding the portal. [See Rules](GameSystem)
 
 - **Gameplay Synopsis**
 
