@@ -26,6 +26,22 @@
 **WORLD 1-3_1-5**
 
 
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-3/Mapa/1.png)
+  ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-3/Mapa/2.png)
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-3/Mapa/3.png)
+  ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-3/Mapa/4.png)
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-3/Mapa/5.png)
+  ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-3/Mapa/6.png)
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-3/Mapa/7.png)
+  ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-3/Mapa/8.png)
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-3/Mapa/9.png)
+  ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-3/Mapa/10.png)
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-3/Mapa/11.png)
+  ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-3/Mapa/Casa.png)
+![]()
+
+
+
 **WORLD 1-6_1-8**
 These are the tile maps that we are going to create.
 
