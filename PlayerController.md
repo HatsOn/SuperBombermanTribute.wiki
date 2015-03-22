@@ -33,8 +33,6 @@ This page belongs to the rules of the Player Controller. They are directly tied 
 
 
 
-[More Rules](GameManager2)
-
 
 
 
