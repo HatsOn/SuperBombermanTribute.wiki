@@ -3,7 +3,7 @@
 
 General PowerUps
 
-![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/powerUps.png)
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/PowerUps/powerUps.png)
 
 
 Single Player Campaign PowerUps
