@@ -6,7 +6,7 @@
 
 ##TILES##
 
-**WORLD 1-2**
+**WORLD 1-1_1-2**
 
 
 ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/1r.png)
@@ -23,10 +23,10 @@
 
 
 
-**WORLD 3-5**
+**WORLD 1-3_1-5**
 
 
-**WORLD 6-8**
+**WORLD 1-6_1-8**
 These are the tile maps that we are going to create.
 
 **1-1**
