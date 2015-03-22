@@ -1,28 +1,32 @@
 [back](home)
+
 [home](home)
 
 ##Room Map##
 
 ##TILES##
 
+**WORLD 1-2**
+
+
 ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/1r.png)
-
+  ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/faro%201.png)
 ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/2n.png)
-
+  ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/faro.png)
 ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/3r.png)
-
+  ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/mig.png)
 ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/4t.png)
-
+  ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/terra%20adalt.png)
 ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/5e.png)
-
+  ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/terra%20sota%20faro.png)
 ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/6e.png)
 
 
 
+**WORLD 3-5**
 
 
-
-
+**WORLD 6-8**
 These are the tile maps that we are going to create.
 
 **1-1**
