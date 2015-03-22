@@ -45,6 +45,8 @@
 
 
 **WORLD 1-6_1-8**
+
+
 ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-6/1-6.1.png)
   ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-6/1-6.2.png)
 ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/Mapes/1-6/1-6.3.png)
