@@ -1,5 +1,9 @@
 [Back](GameSystem)
 
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/PJ/PJ.png)
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/PJ/PJ%20Side.png)
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Bomberman%20tiles/PJ/PJ%20Back.png)
+
 This page belongs to the rules of the Player Controller. They are directly tied to other entities.
 
 **Characteristics**
@@ -36,4 +40,3 @@ This page belongs to the rules of the Player Controller. They are directly tied 
 
 
  
-
