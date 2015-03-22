@@ -1,3 +1,6 @@
+[Home](home)
+[back](home)
+
 ##SCREENS##
 
 ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/Screens/firstScreen.png)
