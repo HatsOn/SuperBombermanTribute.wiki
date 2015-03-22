@@ -7,13 +7,21 @@
 
 ![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/1r.png)
 
-![]()
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/2n.png)
 
-![]()
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/3r.png)
 
-![]()
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/4t.png)
 
-![]()
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/5e.png)
+
+![](https://github.com/HatsOn/SuperBombermanTribute/blob/master/Pictures/6e.png)
+
+
+
+
+
+
 
 These are the tile maps that we are going to create.
 
